@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "cebeb188841a0310",
+    "type": "split",
+    "children": [
+      {
+        "id": "3bf3403da02572e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a67918d3f6403140",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "工作月报、周报/10月月报.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10月月报"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d6e717abe0fe53d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "c3528a86d1af147c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba5cf9b2e1830ad0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "75f504b762a5dfa8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "6aa188a565d0a812",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 303.5
+  },
+  "right": {
+    "id": "6399edf54fe8db03",
+    "type": "split",
+    "children": [
+      {
+        "id": "523590c75deeefa9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53e5096f7df936d4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "欢迎.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "欢迎 的反向链接列表"
+            }
+          },
+          {
+            "id": "a840a66e708c37ce",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "欢迎.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "欢迎 的出链列表"
+            }
+          },
+          {
+            "id": "d98756ea0dd259ea",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "b632a74d32400a3b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "欢迎.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "欢迎 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "a67918d3f6403140",
+  "lastOpenFiles": [
+    "2026-01-31.md",
+    "2026-01-30-时空详设待修改点.md",
+    "2026-01-29.md",
+    "2026-01-29-表.md",
+    "2026-01-27-时空底座格网剖分.md",
+    "未命名.canvas",
+    "代码库/插件功能/单元测试.md",
+    "2026-01-26.md",
+    "项目/wh-miandian/维护细节/华兴内网登录及维护操作.md",
+    "2026-01-23.md",
+    "项目/wh-miandian/维护细节/imei终端添加.md",
+    "项目/wh-miandian/维护细节/专项维护.md",
+    "项目/wh-miandian/维护细节/终端数据接收文档.md",
+    "2026-01-23-quaztz.md",
+    "项目/wh-miandian/维护细节/接口日志导出.md",
+    "项目/wh-miandian/维护细节/路线维护.md",
+    "项目/wh-miandian/维护细节/增加权限.md",
+    "项目/wh-miandian/资料文档.md",
+    "2026-01-19.md",
+    "2026-01-21.md",
+    "2026-01-16-时空底座-时空网格计算.md",
+    "2026-01-14.md",
+    "2026-01-13-时空底座 时空建模.md",
+    "2026-01-12-海南无人机-光电吊舱改造.md",
+    "2026-01-06-.md",
+    "2026-01-05.md",
+    "2025-12-26-出差总结.md",
+    "未命名 1.canvas",
+    "未命名.base",
+    "知识库/word",
+    "未命名 1.base",
+    "工作月报、周报",
+    "git",
+    "项目/海南无人机",
+    "知识库/Java/JUC",
+    "知识库/Java",
+    "项目/wh-huaxing",
+    "知识库/天气"
+  ]
+}
